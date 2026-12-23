@@ -71,7 +71,7 @@ An instruction can be forgotten. A hook is a command Claude Code runs by itself 
 }
 ```
 
-Change `mcp__playwright__.*` to the tools you want to guard. Each action gives the session 10 more minutes, so the browser is free 10 minutes after its last action. A helper agent inside a session counts as a separate agent.
+Change `mcp__playwright__.*` to the tools you want to guard. Only the tools you name here are stopped, so name every tool that reaches the browser. Each action gives the session 10 more minutes, so the browser is free 10 minutes after its last action. A helper agent inside a session counts as a separate agent.
 
 ## The rules it keeps
 
